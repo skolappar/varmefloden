@@ -183,7 +183,8 @@ function bild(spec, stor) {
   if (spec.typ === 'par') {
     s += '<g transform="translate(2,12) scale(0.42)">' + objekt(spec.a) + '</g>';
     s += '<g transform="translate(56,12) scale(0.42)">' + objekt(spec.b) + '</g>';
-    s += pil(spec.rikt);
+    /* the question's own picture has no arrow: it showed the right answer */
+    s += stor ? '<text x="50" y="57" text-anchor="middle" font-size="26" font-weight="700" fill="#0E7C7B">?</text>' : pil(spec.rikt);
   } else if (spec.typ === 'rad') {
     s += '<g transform="translate(0,18) scale(0.30)">' + objekt(spec.a) + '</g>';
     s += '<g transform="translate(35,18) scale(0.30)">' + objekt(spec.b) + '</g>';

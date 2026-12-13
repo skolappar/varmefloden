@@ -140,6 +140,8 @@ h1 { font-size: 40px; margin: 4px 0 10px; letter-spacing: 0.5px; }
   #scen { width: min(46vw, 20vh); }
   #forklaring { font-size: 17px; }
   #kottenSpel { width: 52px; height: 52px; top: 60px; }
+  #hud { gap: 8px; }
+  #prickar { font-size: 12px; letter-spacing: 1px; }
 }
 @media (max-height: 800px) and (min-width: 641px) {
   .svar .bild { width: min(84px, 19vh); }

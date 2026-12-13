@@ -124,8 +124,8 @@ window.KS = {
       scen: { typ: 'rad', a: 'termos', b: 'metall', c: 'luft' },
       ratt: { namn: 'Luften isolerar', typ: 'luft' },
       fel: [
-        { namn: 'Luften leder värme', typ: 'metall' },
-        { namn: 'Luften kyler drycken', typ: 'glas-material' }
+        { namn: 'Luften leder värme', typ: 'luft' },
+        { namn: 'Luften kyler drycken', typ: 'luft' }
       ],
       forkl: 'Luft leder värme mycket dåligt. Luftlagret i termosen isolerar, så drycken håller sig varm länge.'
     },
@@ -140,7 +140,7 @@ window.KS = {
         { namn: 'Glasmuggen', typ: 'glasmugg' },
         { namn: 'Plastmuggen', typ: 'plastmugg' }
       ],
-      forkl: 'Termosen har isolerande väggar och lock. Glaset och plastmuggen släpper ut värmen direkt.'
+      forkl: 'Termosen har isolerande väggar och lock. Glasmuggen och plastmuggen har inget lock och släpper ut värmen snabbt.'
     },
     {
       niva: 3,
